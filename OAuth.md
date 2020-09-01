@@ -1,0 +1,1 @@
+https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth#web_applications
